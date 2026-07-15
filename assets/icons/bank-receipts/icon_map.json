@@ -1,0 +1,25 @@
+{
+  "BBVA_EXPENSES_DEBIT_CARD": "bbva.svg",
+  "BBVA_EXPENSES_PLIN_MERCHANT_QR": "bbva_plin.svg",
+  "BBVA_EXPENSES_SERVICE_PAYMENT": "bbva.svg",
+  "BBVA_EXPENSES_PLIN": "bbva_plin.svg",
+
+  "BCP_EXPENSES_ATM_WITHDRAWAL": "bcp.svg",
+  "BCP_EXPENSES_CREDIT_CARD": "bcp.svg",
+  "BCP_EXPENSES_DEBIT_CARD": "bcp.svg",
+  "BCP_EXPENSES_SERVICE_PAYMENT": "bcp.svg",
+  "BCP_EXPENSES_OTHER_BANKS": "bcp.svg",
+  "BCP_EXPENSES_THIRD_PARTY_TRANSFER": "bcp.svg",
+  "BCP_EXPENSES_YAPE": "yape.svg",
+  "BCP_EXPENSES_YAPE_PAYMENT": "yape.svg",
+  "BCP_EXPENSES_YAPE_SERVICE_PAYMENT": "yape.svg",
+  "BCP_INCOMES_ATM_DEPOSIT": "bcp.svg",
+  "BCP_INCOMES_YAPE": "yape.svg",
+
+  "IBK_EXPENSES_PLIN": "ibk_plin.svg",
+
+  "EFECTIVA_EXPENSES_TRANSFER": "efectibank.svg",
+
+  "CASH": "default.svg",
+  "DEFAULT": "default.svg"
+}
