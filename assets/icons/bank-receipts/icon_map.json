@@ -1,0 +1,19 @@
+{
+  "BBVA_DEBIT_CARD": "bbva.svg",
+  "BBVA_PLIN_MERCHANT_QR": "bbva_plin.svg",
+  "BBVA_SERVICE_PAYMENT": "bbva.svg",
+  "BBVA_PLIN": "bbva_plin.svg",
+
+  "BCP_DEBIT_CARD": "bcp.svg",
+  "BCP_OTHER_BANKS": "bcp.svg",
+  "BCP_THIRD_PARTY_TRANSFER": "bcp.svg",
+  "BCP_YAPE": "yape.svg",
+  "BCP_YAPE_PAYMENT": "yape.svg",
+
+  "IBK_PLIN": "ibk_plin.svg",
+
+  "EFECTIVA_TRANSFER": "efectibank.svg",
+
+  "CASH": "default.svg",
+  "DEFAULT": "default.svg"
+}
