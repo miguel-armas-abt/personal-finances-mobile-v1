@@ -1,0 +1,9 @@
+{
+  "BBVA_DEBIT_CARD": "bbva.svg",
+  "BBVA_PLIN": "plin.svg",
+  "BBVA_PLIN_MERCHANT_QR": "plin.svg",
+  "BBVA_SERVICE_PAYMENT": "bbva.svg",
+  "IBK_PLIN": "ibk.svg",
+  "BCP_DEBIT_CARD": "yape.svg",
+  "DEFAULT": "default.svg"
+}
